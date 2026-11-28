@@ -7,9 +7,9 @@
 # "Require review from Code Owners" (see SETUP-CHECKLIST.md).
 
 # Catch-all: anything not matched below needs the lead.
-*            @TODO-lead
+*            @hichemuuus
 
-/contract/   @TODO-lead
+/contract/   @hichemuuus
 /backend/    @TODO-backend-1 @TODO-backend-2
 /frontend/   @TODO-frontend-1 @TODO-frontend-2
 /design/     @TODO-design-1 @TODO-design-2
