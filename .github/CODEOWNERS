@@ -1,0 +1,16 @@
+# CODEOWNERS
+#
+# Order matters: GitHub uses the LAST matching rule, so the catch-all goes FIRST
+# and the specific folder rules below take precedence over it.
+#
+# Replace every @TODO-* placeholder with a real GitHub username before enabling
+# "Require review from Code Owners" (see SETUP-CHECKLIST.md).
+
+# Catch-all: anything not matched below needs the lead.
+*            @TODO-lead
+
+/contract/   @TODO-lead
+/backend/    @TODO-backend-1 @TODO-backend-2
+/frontend/   @TODO-frontend-1 @TODO-frontend-2
+/design/     @TODO-design-1 @TODO-design-2
+/docs/       @TODO-qa @TODO-presenter

@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+
+# Dependencies / build output
+node_modules/
+__pycache__/
+venv/
+dist/
+build/
+
+# Secrets and local env
+.env
+
+# Local-only setup notes
+SETUP-CHECKLIST.md
