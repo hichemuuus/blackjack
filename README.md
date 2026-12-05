@@ -455,15 +455,15 @@ development workflow. Before opening a pull request:
 
 The project is developed by the contributors listed in [`LICENSE`](LICENSE):
 
-- [hichemuuus](https://github.com/hichemuuus)
-- khadija_rfs ([@fuanaaa](https://github.com/fuanaaa))
-- Azln ([@Azln0](https://github.com/Azln0))
-- [critiveneines-ux](https://github.com/critiveneines-ux)
-- Bouakili_Nesrine ([@DevNessrine-3134](https://github.com/DevNessrine-3134))
+- BOUHADJEB Hichem [hichemuuus](https://github.com/hichemuuus)
+- REFFES Khadidja ([@fuanaaa](https://github.com/fuanaaa))
+- ZOHRET BOUHALOUANE Abdelrahmen([@Azln0](https://github.com/Azln0))
+- HAMOU Ines [critiveneines-ux](https://github.com/critiveneines-ux)
+- BOUAKILI Nesrine ([@DevNessrine-3134](https://github.com/DevNessrine-3134))
 - BENDAHA Ahmed ([@goldahmed15](https://github.com/goldahmed15))
-- [Kacemkd7](https://github.com/Kacemkd7)
-- Rayaine (@MECHRANE-Rayaine-Karim)
-- [rine251](https://github.com/rine251)
+- KADRAOUI Mohamed el Kacem[Kacemkd7](https://github.com/Kacemkd7)
+- MECHERNANE Rayaine karim (@MECHRANE-Rayaine-Karim)
+- BERRACHED Serine [rine251](https://github.com/rine251)
 
 ## License
 
