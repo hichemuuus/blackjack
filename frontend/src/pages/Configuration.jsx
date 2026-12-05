@@ -212,7 +212,7 @@ export default function Configuration({ data, refresh, notify }) {
                 <PlusIcon size={15} /> Add order
               </button>
             </div>
-            <div className="table-wrap">
+            <div className="table-wrap" tabIndex={0}>
               <table className="data-table">
                 <thead>
                   <tr>
@@ -260,7 +260,7 @@ export default function Configuration({ data, refresh, notify }) {
               </div>
               <Badge tone="blue" dot>{data.workers.length} people</Badge>
             </div>
-            <div className="table-wrap">
+            <div className="table-wrap" tabIndex={0}>
               <table className="data-table">
                 <thead>
                   <tr>
@@ -316,7 +316,7 @@ export default function Configuration({ data, refresh, notify }) {
               </div>
               <Badge tone="violet" dot>{data.machines.length} assets</Badge>
             </div>
-            <div className="table-wrap">
+            <div className="table-wrap" tabIndex={0}>
               <table className="data-table">
                 <thead>
                   <tr>
@@ -367,7 +367,7 @@ export default function Configuration({ data, refresh, notify }) {
               </div>
               <Badge tone="emerald" dot>{data.resources.length} materials</Badge>
             </div>
-            <div className="table-wrap">
+            <div className="table-wrap" tabIndex={0}>
               <table className="data-table">
                 <thead>
                   <tr>

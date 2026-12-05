@@ -69,8 +69,8 @@ export function ConvergenceChart({ history }) {
       >
         <defs>
           <linearGradient id="bestArea" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#2563eb" stopOpacity="0.22" />
-            <stop offset="100%" stopColor="#2563eb" stopOpacity="0.01" />
+            <stop offset="0%" stopColor="#c8b58b" stopOpacity="0.18" />
+            <stop offset="100%" stopColor="#c8b58b" stopOpacity="0.01" />
           </linearGradient>
         </defs>
         {chart.yTicks.map((tick, index) => (

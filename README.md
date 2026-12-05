@@ -1,6 +1,6 @@
-# Atelier Nord — Clothing Production Optimizer
+# BLACKJACK — Clothing Production Optimizer
 
-An end-to-end production scheduling optimizer for a clothing factory. A FastAPI backend
+BLACKJACK is an end-to-end production scheduling optimizer for a clothing factory. A FastAPI backend
 generates feasible worker, machine and resource schedules with a Slime Mould Algorithm (SMA),
 while a React dashboard lets planners edit factory data, run the optimizer and inspect the
 result.
@@ -19,6 +19,7 @@ production equity and resource-security use.
 ## Contents
 
 - [Overview](#overview)
+- [Brand identity](#brand-identity)
 - [Key features](#key-features)
 - [Tech stack](#tech-stack)
 - [Architecture](#architecture)
@@ -50,6 +51,25 @@ practical dashboard around it:
 
 The shipped sample factory is a demo dataset; the optimizer itself is data-driven through the
 API.
+
+## Brand identity
+
+BLACKJACK uses a flat, sharp-edged monochrome identity built on pure black `#000000`, charcoal
+`#2B2E33`, off-white `#F4F4F1`, white `#FFFFFF`, metallic silver `#A1A8B3`, and a restrained
+electric-blue focus accent `#3B82F6`. The wordmark is set in Space Grotesk at 700 weight with
+`0.18em` tracking.
+
+Brand assets live in `frontend/public/`:
+
+- `logo-symbol.svg` — standalone symbol using `currentColor`
+- `logo-primary.svg` — off-white primary lockup
+- `logo-dark.svg` — white-on-black lockup
+- `logo-light.svg` — black-on-white lockup
+- `favicon.svg` — adaptive favicon for light and dark browser themes
+- `app-icon.svg` — desktop launcher icon
+
+The reusable React lockup is
+[`frontend/src/components/BrandLogo.tsx`](frontend/src/components/BrandLogo.tsx).
 
 ## Key features
 
@@ -137,6 +157,13 @@ projetROP/
 │   │   └── smoke_test.py    # standalone model smoke tests
 │   └── requirements.txt
 ├── frontend/
+│   ├── public/              # BLACKJACK brand assets
+│   │   ├── app-icon.svg
+│   │   ├── favicon.svg
+│   │   ├── logo-dark.svg
+│   │   ├── logo-light.svg
+│   │   ├── logo-primary.svg
+│   │   └── logo-symbol.svg
 │   ├── index.html
 │   ├── package.json
 │   ├── vite.config.js       # dev proxy /api → 127.0.0.1:8000
@@ -146,7 +173,7 @@ projetROP/
 │       ├── main.jsx
 │       ├── styles.css
 │       ├── utils.js
-│       ├── components/      # charts, icons, shared UI
+│       ├── components/      # charts, icons, brand lockup, shared UI
 │       └── pages/           # Dashboard, Configuration, Optimization, Results
 ├── docs/
 │   ├── model.md             # mathematical model and assumptions

@@ -198,7 +198,7 @@ export default function Results({ results, data, onNavigate, stale, notify }) {
         subtitle="These are not pass/fail: each is priced by a configurable weight and therefore influences the search."
         actions={<Badge tone="violet">5 soft constraints</Badge>}
       >
-        <div className="table-wrap">
+        <div className="table-wrap" tabIndex={0}>
           <table className="data-table">
             <thead>
               <tr>
@@ -241,7 +241,7 @@ export default function Results({ results, data, onNavigate, stale, notify }) {
       </Section>
 
       <Section title="Production quantities & order fill" subtitle="f_o = produced / requested; zero-demand orders have an undefined fill rate and are excluded from the spread." actions={<Badge tone="emerald">{pct(totals.fulfillment_pct)} overall fill</Badge>}>
-        <div className="table-wrap">
+        <div className="table-wrap" tabIndex={0}>
           <table className="data-table">
             <thead>
               <tr>
@@ -282,7 +282,7 @@ export default function Results({ results, data, onNavigate, stale, notify }) {
 
       <div className="grid two-one">
         <Section title="Worker load & fairness" subtitle="u_w = hours worked / H_w. Overtime is hours above H_w." actions={<Badge tone="violet">spread {num(totals.load_spread, 4)}</Badge>}>
-          <div className="table-wrap">
+          <div className="table-wrap" tabIndex={0}>
             <table className="data-table compact-table">
               <thead>
                 <tr>
@@ -335,7 +335,7 @@ export default function Results({ results, data, onNavigate, stale, notify }) {
           </div>
         }
       >
-        <div className="table-wrap tall">
+        <div className="table-wrap tall" tabIndex={0}>
           <table className="data-table compact-table">
             <thead>
               <tr>
@@ -403,7 +403,7 @@ export default function Results({ results, data, onNavigate, stale, notify }) {
         subtitle="Hard cap B_r still applies. Consumption inside the striped reserve is soft and priced by γ v_r / S_r."
         actions={<Badge tone={totals.resources_in_reserve > 0 ? "amber" : "emerald"}>{totals.resources_in_reserve} reserves touched</Badge>}
       >
-        <div className="table-wrap">
+        <div className="table-wrap" tabIndex={0}>
           <table className="data-table resource-table">
             <thead>
               <tr>
@@ -458,7 +458,7 @@ export default function Results({ results, data, onNavigate, stale, notify }) {
         actions={<button className="button ghost small" onClick={() => setShowTasks((value) => !value)}>{showTasks ? "Hide" : "Show"} {results.task_workload.length} tasks</button>}
       >
         {showTasks ? (
-          <div className="table-wrap">
+          <div className="table-wrap" tabIndex={0}>
             <table className="data-table compact-table">
               <thead>
                 <tr>

@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { api } from "./api.js";
 import { cx } from "./utils.js";
 import { Spinner, Toast } from "./components/ui.jsx";
+import { BrandLogo } from "./components/BrandLogo";
 import {
   AlertIcon,
   ChartIcon,
@@ -109,7 +110,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = `Atelier Nord · ${TITLES[route] || "Production Optimizer"}`;
+    document.title = `BLACKJACK · ${TITLES[route] || "Production Optimizer"}`;
   }, [route]);
 
   const navigate = useCallback((next) => {
@@ -194,8 +195,10 @@ export default function App() {
     return (
       <div className="boot-screen">
         <div className="boot-card">
-          <div className="boot-logo"><FactoryIcon size={30} /></div>
-          <h1>Atelier Nord</h1>
+          <div className="boot-logo" aria-hidden="true">
+            <BrandLogo variant="symbol" theme="dark" size={30} label={null} />
+          </div>
+          <h1>BLACKJACK</h1>
           <p>Connecting to the production optimizer…</p>
           <div className="boot-progress"><span /></div>
         </div>
@@ -225,9 +228,11 @@ export default function App() {
     <div className={cx("app-shell", sidebarOpen && "sidebar-open")}>
       <aside className="sidebar">
         <div className="brand">
-          <div className="brand-mark"><FactoryIcon size={22} /></div>
+          <div className="brand-mark" aria-hidden="true">
+            <BrandLogo variant="symbol" theme="dark" size={20} label={null} />
+          </div>
           <div className="brand-copy">
-            <strong>Atelier Nord</strong>
+            <strong>BLACKJACK</strong>
             <span>Production optimizer</span>
           </div>
           <button className="sidebar-close" onClick={() => setSidebarOpen(false)} aria-label="Close navigation">
@@ -280,8 +285,10 @@ export default function App() {
           <button className="hamburger" onClick={() => setSidebarOpen(true)} aria-label="Open navigation">
             <span /><span /><span />
           </button>
+          <BrandLogo variant="primary" theme="dark" size={13} className="topbar-brand" />
+          <span className="topbar-sep">/</span>
           <div className="topbar-title">
-            <ActiveIcon size={17} />
+            <ActiveIcon size={16} />
             <span>{TITLES[route]}</span>
           </div>
           <div className="topbar-actions">
@@ -326,7 +333,7 @@ export default function App() {
         </main>
 
         <footer className="app-footer">
-          <span>Clothing production scheduling MVP · Slime Mould Algorithm</span>
+          <span>BLACKJACK · Clothing production scheduling · Slime Mould Algorithm</span>
           <span>
             {results
               ? `Last run ${new Date(results.generated_at).toLocaleString("en-GB")}`

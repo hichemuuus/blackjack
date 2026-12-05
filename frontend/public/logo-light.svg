@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none">
+  <rect width="320" height="200" fill="#FFFFFF" />
+  <g transform="translate(100 18)" fill="#000000">
+    <path d="M22 20L54 34L44 44L34 40L48 54L38 64L22 48L28 42L22 20Z" />
+    <path d="M98 20L66 34L76 44L86 40L72 54L82 64L98 48L92 42L98 20Z" />
+    <path d="M22 100L56 66L66 76L44 98L22 100Z" />
+    <path d="M98 100L64 66L54 76L76 98L98 100Z" />
+    <path d="M60 49L63 57L71 60L63 63L60 71L57 63L49 60L57 57L60 49Z" />
+  </g>
+  <text x="160" y="162" text-anchor="middle" fill="#000000" font-family="'Space Grotesk', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="5.5">BLACKJACK</text>
+</svg>

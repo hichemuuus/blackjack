@@ -87,7 +87,7 @@ export default function Dashboard({ data, results, onNavigate, stale }) {
       <div className="hero-panel">
         <div className="hero-copy">
           <div className="eyebrow">
-            <FactoryIcon size={15} /> Atelier Nord · 10-day horizon
+            <FactoryIcon size={14} /> BLACKJACK · 10-day horizon
           </div>
           <h1>Production control tower</h1>
           <p>
@@ -338,7 +338,7 @@ export default function Dashboard({ data, results, onNavigate, stale }) {
             </button>
           }
         >
-          <div className="table-wrap">
+          <div className="table-wrap" tabIndex={0}>
             <table className="data-table compact-table">
               <thead>
                 <tr>

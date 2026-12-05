@@ -250,7 +250,11 @@ export default function Optimization({ data, results, busy, onRun, onSaveWeights
         </div>
         <div className="weight-grid">
           {WEIGHT_FIELDS.map((field) => (
-            <Field key={field.key} label={`${field.symbol} · ${field.label}`} hint={field.hint}>
+            <Field
+              key={field.key}
+              label={<><span className="field-symbol">{field.symbol}</span> · {field.label}</>}
+              hint={field.hint}
+            >
               <input
                 type="number"
                 min="0"
