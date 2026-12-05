@@ -2,14 +2,17 @@
 
 <!-- One or two sentences. What does this PR do and why? -->
 
-## Team / folder
+## Scope
 
-<!-- Your team and the folder(s) you touched, e.g. Backend / backend/ -->
+<!-- Areas touched: backend, frontend, optimizer, documentation, tooling. -->
 
 ## How to test
 
-<!-- Steps a reviewer can follow, or the command to run. -->
+<!-- Steps a reviewer can follow, or the commands to run. -->
 
-## Touches another team's folder? (yes/no, which)
+## Checklist
 
-<!-- If yes, name the folder and the team you asked. -->
+- [ ] Backend smoke tests pass
+- [ ] Frontend production build succeeds
+- [ ] Documentation and `docs/model.md` remain accurate
+- [ ] No secrets, local environment files or build artifacts are included

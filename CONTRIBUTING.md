@@ -1,36 +1,56 @@
 # Contributing
 
-## One-time setup
+## Setup
 
 ```bash
 git clone https://github.com/hichemuuus/blackjack.git
 cd blackjack
-git checkout team/<your-team>
 ```
 
-## Before you start working
+Install the backend and frontend dependencies as described in the
+[README](README.md#getting-started).
+
+## Development workflow
+
+1. Create a focused branch from `main`.
+2. Keep changes small and limited to the relevant area.
+3. Update documentation when behavior or the mathematical model changes.
+4. Open a pull request into `main`.
+
+## Before opening a pull request
+
+Run the checks locally:
 
 ```bash
-git pull --rebase origin team/<your-team>
+cd backend
+.venv/bin/python tests/smoke_test.py
+
+cd ../frontend
+npm run build
 ```
 
-## Saving your work
+Also confirm that:
 
-```bash
-git add <your folder>
-git commit -m "<team>: <what>"
-git push origin team/<your-team>
+- no `.env` files, credentials, local databases or build output are committed;
+- the optimizer still satisfies all six hard constraints;
+- the README and [`docs/model.md`](docs/model.md) remain accurate.
+
+## Commit messages
+
+Use a short, imperative summary, for example:
+
+```text
+feat: add per-resource reserve usage to results
+fix: reject zero machine capacity
+docs: document the decoding strategy
 ```
 
 ## Pull requests
 
-- Open a PR from `team/<your-team>` into `main` at each checkpoint.
-- Never push to `main`.
-- Never edit another team's folder. If you need a change there, ask that team or the lead.
+Describe what changed, why it changed, and how it was tested. Include the commands
+you ran and any behavior that reviewers should verify manually.
 
-## Rules
+## Reporting issues
 
-- One owner per task.
-- Report blockers immediately.
-- QA tests continuously.
-- No new features after feature freeze without the lead's approval.
+Include the branch or commit, the steps to reproduce, the expected result and the
+actual result. Do not include secrets or personal data in reports.
