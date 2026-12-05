@@ -31,6 +31,7 @@ production equity and resource-security use.
 - [Reference run](#reference-run)
 - [Limitations](#limitations)
 - [Contributing](#contributing)
+- [Contributors](#contributors)
 - [License](#license)
 
 ---
@@ -442,15 +443,27 @@ Results are seed-dependent; the UI exposes the seed so runs are reproducible.
 
 ## Contributing
 
-Contributors: [@hichemuuus](https://github.com/hichemuuus) and
-[@fuanaaa](https://github.com/fuanaaa). Issues and pull requests are welcome; see
-[`CONTRIBUTING.md`](CONTRIBUTING.md) for the development workflow. Before opening a pull
-request:
+Issues and pull requests are welcome; see [`CONTRIBUTING.md`](CONTRIBUTING.md) for the
+development workflow. Before opening a pull request:
 
 1. Run the model smoke tests: `cd backend && .venv/bin/python tests/smoke_test.py`.
 2. Build the frontend: `cd frontend && npm run build`.
 3. Keep the optimizer's mathematical model and hard-constraint guarantees intact.
 4. Do not commit virtual environments, `node_modules`, build output or local `.env` files.
+
+## Contributors
+
+The project is developed by the contributors listed in [`LICENSE`](LICENSE):
+
+- [hichemuuus](https://github.com/hichemuuus)
+- khadija_rfs ([@fuanaaa](https://github.com/fuanaaa))
+- Azln ([@Azln0](https://github.com/Azln0))
+- [critiveneines-ux](https://github.com/critiveneines-ux)
+- Bouakili_Nesrine ([@DevNessrine-3134](https://github.com/DevNessrine-3134))
+- BENDAHA Ahmed ([@goldahmed15](https://github.com/goldahmed15))
+- [Kacemkd7](https://github.com/Kacemkd7)
+- Rayaine (@MECHRANE-Rayaine-Karim)
+- [rine251](https://github.com/rine251)
 
 ## License
 

@@ -1,5 +1,19 @@
 # Contributing
 
+## Contributors
+
+BLACKJACK is developed by the contributors listed in [`LICENSE`](LICENSE):
+
+- [hichemuuus](https://github.com/hichemuuus)
+- khadija_rfs ([@fuanaaa](https://github.com/fuanaaa))
+- Azln ([@Azln0](https://github.com/Azln0))
+- [critiveneines-ux](https://github.com/critiveneines-ux)
+- Bouakili_Nesrine ([@DevNessrine-3134](https://github.com/DevNessrine-3134))
+- BENDAHA Ahmed ([@goldahmed15](https://github.com/goldahmed15))
+- [Kacemkd7](https://github.com/Kacemkd7)
+- Rayaine (@MECHRANE-Rayaine-Karim)
+- [rine251](https://github.com/rine251)
+
 ## Setup
 
 ```bash
