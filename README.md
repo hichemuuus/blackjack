@@ -462,7 +462,7 @@ The project is developed by the contributors listed in [`LICENSE`](LICENSE):
 - BOUAKILI Nesrine ([@DevNessrine-3134](https://github.com/DevNessrine-3134))
 - BENDAHA Ahmed ([@goldahmed15](https://github.com/goldahmed15))
 - KADRAOUI Mohamed el Kacem[Kacemkd7](https://github.com/Kacemkd7)
-- MECHERNANE Rayaine karim (@MECHRANE-Rayaine-Karim)
+- MECHERNANE Rayaine karim ([@MECHRANE-Rayaine-Karim](https://github.com/MECHERNANE-Rayaine-Karim))
 - BERRACHED Serine [rine251](https://github.com/rine251)
 
 ## License
